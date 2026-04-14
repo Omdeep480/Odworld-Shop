@@ -1,0 +1,21 @@
+# Node
+node_modules/
+package-lock.json
+
+# React / Vite build
+dist/
+build/
+
+# Java / Spring Boot
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
